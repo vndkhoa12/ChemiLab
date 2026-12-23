@@ -1,0 +1,5 @@
+{
+  "name": "ChemiLab",
+  "description": "A high-fidelity virtual chemistry sandbox with split-screen architecture, draw-to-create mechanics, and AI-powered tutoring.",
+  "requestFramePermissions": []
+}
