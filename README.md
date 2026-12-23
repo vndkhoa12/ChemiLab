@@ -2,7 +2,7 @@
 
 ChemiLab là ứng dụng web mô phỏng thí nghiệm Hóa học vô cơ phổ thông, giúp giải quyết rào cản về chi phí hóa chất và rủi ro an toàn của phòng thí nghiệm truyền thống, đồng thời thay thế cách học thuộc phương trình máy móc bằng trải nghiệm tương tác trực quan. Người dùng có thể kéo thả hóa chất vào bình phản ứng, tùy chỉnh điều kiện nhiệt độ hoặc chất xúc tác và trò chuyện với gia sư AI **ChemXAI** để được giải thích cơ chế phản ứng dựa trên chính lịch sử thí nghiệm của mình.
 
-![Giao diện phòng thí nghiệm ảo ChemiLab](assets/workspace.png)
+![Demo phản ứng hóa học có điều kiện nhiệt độ và Nhật ký phương trình](assets/reaction-demo.png)
 
 <p align="center">
   <img src="assets/ai-tutor.png" alt="Trợ lý AI ChemXAI giải thích phản ứng theo ngữ cảnh" width="420" />
