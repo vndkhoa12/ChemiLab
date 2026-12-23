@@ -8,11 +8,7 @@ ChemiLab là ứng dụng web mô phỏng thí nghiệm Hóa học vô cơ phổ
 ![Phản ứng minh họa 2Na + Cl2 -> 2NaCl](assets/reaction-nacl.png)
 *Phản ứng minh họa `2Na + Cl₂ → 2NaCl` (tạo sản phẩm NaCl và lưu Nhật ký).*
 
-<p align="center">
-  <img src="assets/ai-chat.png" alt="Khung chat với Trợ lý AI ChemXAI" width="400" />
-  <br />
-  <em>Khung chat hỏi đáp cùng Trợ lý AI ChemXAI.</em>
-</p>
+
 
 ![Phản ứng không xảy ra Cu + HCl](assets/reaction-no-cu-hcl.png)
 *Phản ứng không xảy ra `Cu + HCl` (ghi nhận thất bại kèm nút Hỏi AI).*
